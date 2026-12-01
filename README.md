@@ -1,2 +1,4 @@
-# cse29-lab10
-My CSE 29 personal website
+## Research Interests
+
+I am interested in autonomous vehicles and
+reinforcement learning.
