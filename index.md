@@ -11,3 +11,11 @@ and *autonomous driving*.
 ## Autonomous Driving
 
 ![Autonomous vehicle](./sac_snapshot.png)
+<details>
+<summary>Click to reveal a C programming joke</summary>
+
+Why do C programmers have trouble making friends?
+
+Because they keep freeing their relationships.
+
+</details>
